@@ -1,0 +1,18 @@
+# Build artifacts
+/bin/
+/dist/
+*.exe
+*.test
+
+# Go coverage
+coverage.out
+
+# Local HomeCtl state
+.homectl/
+
+# Local environment
+.env
+
+# Editors
+.vscode/
+.idea/
